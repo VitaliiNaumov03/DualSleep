@@ -9,21 +9,15 @@ A more convenient solution is to use DualSleep.
 
 ## How to use
 
-Close all games/apps that control the gamepad and simply launch DualSleep. The controller backlight will immediately switch to charging mode and turn off completely when PC is shut down.
+Close all games/apps that control the gamepad and  launch DualSleep. The controller backlight will immediately switch to charging mode or turn off completely if its battery is fully charged. This script also resets all other settings, such as adaptive triggers, vibration and player/mic LEDs.
 
 ## How it was created
 
-Since Sony's official library for managing its gamepads is not publicly available, the byte sequence for turning off the backlight was obtained from the official PlayStation Accessories app. After closing, it sends a command that correctly turns off the gamepad backlight regardless of which program or game originally set it.
+The byte sequence was obtained from [duaLib](https://github.com/WujekFoliarz/duaLib) - an open source version of the official sony controller library.
 
-I intercepted this command using a USB sniffer and recreated it as a script. It is an exact copy of the original, so it shouldn't break anything.
+## Supported models
 
-## DualSense Edge & DualShock 4 support
-
-The script was tested on regular DualSense controller as it's the only controller I own. To test it on other models, Product ID should be changed to:
-* **DualSense Edge**: `0DF2`
-* **DualShock 4**: 	`05C4`
-
-Vendor ID should be left as is.
+The script works with **DualSense** and **Dualsense Edge** via a wired connection only.
 
 ## Building from source
 
