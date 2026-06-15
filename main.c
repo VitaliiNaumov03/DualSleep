@@ -4,7 +4,7 @@
 #define DUALSENSE_PRODUCT_ID 0x0ce6
 #define DUALSENSE_EDGE_PRODUCT_ID 0x0df2
 
-hid_device* OpenDevice(){
+hid_device* OpenDevice(void){
     hid_device *device = hid_open(VENDOR_ID, DUALSENSE_PRODUCT_ID, NULL);
 
     if (!device){
